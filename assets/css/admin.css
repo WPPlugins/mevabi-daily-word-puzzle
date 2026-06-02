@@ -1,0 +1,57 @@
+/* ==========================================================================
+   Mevabi Daily Word Puzzle — Admin styles
+   ========================================================================== */
+
+.mevabi-dwp-color-dot {
+	display: inline-block;
+	width:  20px;
+	height: 20px;
+	border-radius: 50%;
+	border: 1px solid #ccc;
+	vertical-align: middle;
+	margin-right: 4px;
+}
+
+.mevabi-dwp-colour-preview { margin-top: 8px; }
+
+/* Shortcode result box */
+.mevabi-dwp-shortcode-result {
+	margin-top: 28px;
+	padding: 20px 24px;
+	background: #f0fdf4;
+	border: 2px solid #6aaa64;
+	border-radius: 6px;
+	max-width: 700px;
+}
+
+.mevabi-dwp-shortcode-result h2 {
+	margin-top: 0;
+	font-size: 1.1rem;
+	color: #1a1a1b;
+}
+
+.mevabi-dwp-shortcode-box {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+	margin-bottom: 8px;
+}
+
+.mevabi-dwp-shortcode-box code {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 8px 12px;
+	font-size: 0.95rem;
+	word-break: break-all;
+	flex: 1;
+}
+
+.mevabi-dwp-copy-btn { white-space: nowrap; flex-shrink: 0; }
+
+/* Word input */
+.mevabi-dwp-word-input {
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+}

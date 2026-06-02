@@ -1,0 +1,38 @@
+/* ==========================================================================
+   Mevabi Daily Word Puzzle — Block editor styles
+   ========================================================================== */
+
+.mevabi-dwp-block-preview {
+	border: 1px dashed #c3c4c7;
+	border-radius: 6px;
+	padding: 24px;
+	text-align: center;
+	background: #f9f9f9;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.mevabi-dwp-block-preview__title {
+	font-weight: 700;
+	font-size: 1.1rem;
+	margin-bottom: 6px;
+}
+
+.mevabi-dwp-block-preview__word {
+	font-size: 2rem;
+	font-weight: 900;
+	letter-spacing: 0.3em;
+	color: #1a1a1b;
+}
+
+.mevabi-dwp-block-preview__dots {
+	display: flex;
+	gap: 6px;
+	justify-content: center;
+	margin-top: 10px;
+}
+
+.mevabi-dwp-block-preview__dot {
+	width: 22px;
+	height: 22px;
+	border-radius: 3px;
+}
