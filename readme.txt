@@ -1,78 +1,210 @@
 === Mevabi – Daily Word Puzzle ===
-Contributors:      mevabien22
-Tags:              word puzzle, word game, daily puzzle, wordle game, wordle today
+Contributors: mevabien22
+Tags: word puzzle, wordle game, daily puzzle, word guessing, educational game
 Requires at least: 6.0
-Tested up to:      7.0
-Requires PHP:      7.4
-Stable tag:        1.0.0
-License:           GPL-2.0-or-later
-License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Tested up to: 7.1
+Requires PHP: 7.4
+Stable tag: 1.0.1
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Embed customisable daily word puzzle games via shortcode or Gutenberg block.
+Create customizable word guessing games and daily word puzzles in WordPress using your own words. Add multiple puzzles with shortcodes or a Gutenberg block.
 
 == Description ==
 
-**Mevabi – Daily Word Puzzle** lets you embed a classic letter-guessing puzzle game anywhere on your WordPress site, inspired by the popular wordle game and wordle today formats.
+**Mevabi – Daily Word Puzzle** lets you create interactive **word puzzle games**, **word guessing games**, and customizable letter-based challenges directly in WordPress.
 
-* **Shortcode:** `[mevabiwd 1="HOUSE" correct="#6aaa64" present="#c9b458" absent="#787c7e"]`
-* **Gutenberg block:** "Mevabi Daily Word Puzzle" — configure everything from the sidebar.
-* **Admin panel:** *Daily Word Puzzle → Shortcode Generator* — choose your word and colour scheme, then copy the ready-made shortcode.
+Create your own puzzles using the words you choose and embed them anywhere on your website. The game is inspired by the popular daily word puzzle format, where players try to discover a hidden word using a limited number of attempts.
 
-**Rules:**
+Use it for **daily word games, vocabulary activities, educational games, classroom activities, language learning, entertainment websites, blogs, and interactive WordPress content**.
 
-* Words up to **5 letters**.
-* Up to **6 attempts**.
-* 🟩 Correct position · 🟨 Wrong position · ⬛ Not in word.
+You control the word used in each puzzle, making the plugin suitable for creating your own custom word challenges instead of relying on a predefined word list.
 
-**Features:**
+### Create your own word puzzles
 
-* Fully accessible — ARIA live regions, keyboard navigation, on-screen keyboard.
-* Dark-mode aware via `prefers-color-scheme`.
-* Custom tile colours per puzzle.
-* Vanilla JS front-end, no jQuery dependency.
-* Physical keyboard and touch support.
-* Multiple independent puzzles on the same page.
-* Internationalisation-ready (`.pot` included).
+Choose a word and turn it into an interactive guessing game. Players enter letters and receive visual feedback after each attempt:
+
+* 🟩 **Correct** — the letter is in the correct position.
+* 🟨 **Present** — the letter is in the word but in the wrong position.
+* ⬛ **Absent** — the letter is not in the word.
+
+The simple gameplay makes the plugin suitable for both casual visitors and educational activities.
+
+### Multiple difficulty levels
+
+Create puzzles with different words and difficulty levels by choosing the words you want players to discover.
+
+Use easier words for beginners and more challenging vocabulary for advanced players. You can create separate puzzles for different groups, topics, lessons, or audiences.
+
+### Custom Word Games for WordPress
+
+The plugin gives you complete control over the hidden word instead of forcing you to use a predefined puzzle database.
+
+This makes it useful for:
+
+* Daily word puzzles
+* Word guessing games
+* Vocabulary games
+* Educational word games
+* Classroom activities
+* Language learning exercises
+* English vocabulary practice
+* Spelling activities
+* Interactive quizzes
+* Brain games
+* Word challenges
+* Website engagement
+* Daily challenges
+* Custom Wordle-style games
+
+### Shortcode
+
+Create a puzzle using the shortcode:
+
+`[mevabiwd 1="HOUSE" correct="#6aaa64" present="#c9b458" absent="#787c7e"]`
+
+The `1` attribute defines the hidden word, while `correct`, `present`, and `absent` let you customize the colors used for the game tiles.
+
+### Gutenberg block
+
+Add the **Mevabi Daily Word Puzzle** block directly from the WordPress block editor.
+
+Configure the puzzle and colors from the block settings without writing a shortcode manually.
+
+### Shortcode Generator
+
+The plugin includes an administration tool at:
+
+**Daily Word Puzzle → Shortcode Generator**
+
+Choose your hidden word, customize the tile colors, and copy the generated shortcode ready to use on your website.
+
+### Features
+
+* Create custom word guessing games with your own words.
+* Build daily word puzzle and daily challenge content.
+* Use multiple independent puzzles on the same page.
+* Gutenberg block support.
+* Shortcode support.
+* Shortcode Generator in the WordPress admin.
+* Up to 5-letter words.
+* Up to 6 attempts per puzzle.
+* Custom colors for correct, present, and absent letters.
+* Physical keyboard support.
+* On-screen keyboard for touch devices.
+* Responsive design for desktop, tablet, and mobile.
+* Keyboard navigation.
+* ARIA live regions for accessibility.
+* Dark mode support through `prefers-color-scheme`.
+* Vanilla JavaScript with no jQuery dependency.
+* Internationalisation-ready with a `.pot` translation file included.
+
+### Educational Word Games
+
+Because the hidden word is completely customizable, the plugin can be used to create interactive learning activities.
+
+Teachers can create puzzles using:
+
+* Vocabulary from a lesson
+* Subject-specific terminology
+* Foreign-language words
+* Key concepts
+* Names and places
+* Spelling exercises
+* Revision activities
+
+For example, a teacher could create a physics vocabulary puzzle using words related to waves, motion, energy, or forces.
+
+### Word Puzzle for Your Website
+
+Use the plugin to add an interactive word game to posts, pages, widgets, landing pages, educational websites, blogs, or other WordPress content.
+
+Each shortcode or Gutenberg block can contain its own independent puzzle, allowing you to create several different word games throughout your website.
 
 == Installation ==
 
-1. Upload the plugin folder to `/wp-content/plugins/` or install via **Plugins → Add New**.
+1. Upload the plugin folder to `/wp-content/plugins/` or install it through **Plugins → Add New**.
 2. Activate the plugin.
-3. Go to **Daily Word Puzzle → Shortcode Generator** to build your first shortcode.
-4. Copy the shortcode and paste it into any post, page, or widget.
+3. Go to **Daily Word Puzzle → Shortcode Generator**.
+4. Enter the word you want players to guess.
+5. Customize the puzzle colors if desired.
+6. Copy the generated shortcode.
+7. Paste the shortcode into a post, page, widget, or shortcode-enabled area.
+
+You can also add the **Mevabi Daily Word Puzzle** block directly from the Gutenberg editor.
 
 == Frequently Asked Questions ==
 
+= What is a word guessing game? =
+
+A word guessing game challenges players to discover a hidden word by entering letters. The plugin provides visual feedback showing which letters are correct, present in another position, or absent from the word.
+
+= Can I create my own Wordle-style game? =
+
+Yes. You can create your own custom word guessing puzzle by choosing the hidden word. The plugin provides a similar letter-guessing gameplay format without requiring a predefined word list.
+
+= Can I choose the word used in the puzzle? =
+
+Yes. The hidden word is defined by you when creating the shortcode or configuring the Gutenberg block.
+
 = How long can the word be? =
-Maximum **5 letters**.
+
+The maximum word length is **5 letters**.
 
 = How many guesses does the player get? =
-**6 attempts**.
 
-= Can I use accented characters? =
-Yes — letters from the extended Latin range (À–ÿ) are supported.
+Players have **6 attempts** to discover the hidden word.
 
-= Can I change the tile colours? =
-Yes. Use the `correct`, `present`, and `absent` shortcode attributes, or configure them in the Shortcode Generator using the colour pickers.
+= Can I create different puzzles for different pages? =
 
-= Can I embed multiple puzzles on the same page? =
-Yes — each shortcode or block instance is fully independent.
+Yes. Every shortcode and Gutenberg block instance is independent, so you can create different puzzles with different words.
 
-= Is the word visible in the page source? =
-Yes — the word is stored in a `data-word` attribute. This plugin is designed for **educational and entertainment** purposes.
+= Can I put multiple puzzles on the same page? =
+
+Yes. Multiple independent word puzzles can be displayed on the same page.
+
+= Can I change the puzzle colors? =
+
+Yes. You can customize the colors for correct letters, letters in the wrong position, and letters that are not present.
+
+= Does the plugin work on mobile devices? =
+
+Yes. The puzzle supports touch devices and includes an on-screen keyboard for mobile users.
+
+= Does it support physical keyboards? =
+
+Yes. Visitors can play using a physical keyboard on desktop and laptop computers.
+
+= Does the plugin support accented characters? =
+
+Yes. Letters from the extended Latin range (À–ÿ) are supported.
+
+= Is the hidden word secure? =
+
+The hidden word is included in the page markup as a `data-word` attribute. Therefore, a technically advanced user can inspect the page source and discover the answer. The plugin is designed for **educational and entertainment purposes**, not for secure examination or assessment systems.
+
+= Can I use the plugin for educational activities? =
+
+Yes. You can create custom vocabulary games, spelling activities, language-learning exercises, revision games, and subject-specific word puzzles using your own words.
 
 == Screenshots ==
 
-1. Front-end word puzzle game — default colours.
-2. Admin panel — shortcode generator with colour pickers.
-3. Gutenberg block — sidebar settings and editor preview.
+1. Front-end custom word guessing game.
+2. Daily Word Puzzle with default tile colors.
+3. Admin Shortcode Generator with customizable color pickers.
+4. Gutenberg block with puzzle settings and editor preview.
+5. Multiple independent word puzzles displayed on the same page.
 
 == Changelog ==
+
+= 1.0.1 =
+* Compatibility tested with WordPress 7.1.
+* Minor compatibility and maintenance updates.
 
 = 1.0.0 =
 * Initial release.
 
 == Upgrade Notice ==
 
-= 1.0.0 =
-Initial release.
+= 1.0.1 =
+Compatibility update for WordPress 7.1 and minor maintenance improvements.
