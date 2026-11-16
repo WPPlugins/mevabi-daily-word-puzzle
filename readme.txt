@@ -4,7 +4,7 @@ Tags: word puzzle, wordle game, daily puzzle, word guessing, educational game
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -99,6 +99,22 @@ Choose your hidden word, customize the tile colors, and copy the generated short
 * Vanilla JavaScript with no jQuery dependency.
 * Internationalisation-ready with a `.pot` translation file included.
 
+### Go Pro
+
+Need more power? **[Mevabi Daily Word Puzzle Pro](https://mevabilabs.com/mevabi-daily-word-puzzle/)** adds:
+
+* Words up to 15 letters.
+* Multiple words and levels.
+* Countdown timer.
+* Custom lives system.
+* Start and end screens.
+* Extended shortcode generator.
+* Extended Gutenberg block.
+* Lifetime updates.
+* Unlimited websites.
+
+[Get the Pro version](https://mevabilabs.com/mevabi-daily-word-puzzle/). You can also compare Free and Pro from **Daily Word Puzzle → DWP Pro** in your WordPress admin.
+
 ### Educational Word Games
 
 Because the hidden word is completely customizable, the plugin can be used to create interactive learning activities.
@@ -149,7 +165,7 @@ Yes. The hidden word is defined by you when creating the shortcode or configurin
 
 = How long can the word be? =
 
-The maximum word length is **5 letters**.
+The maximum word length is **5 letters** in the free version. The [Pro version](https://mevabilabs.com/mevabi-daily-word-puzzle/) supports words up to 15 letters.
 
 = How many guesses does the player get? =
 
@@ -197,6 +213,12 @@ Yes. You can create custom vocabulary games, spelling activities, language-learn
 
 == Changelog ==
 
+= 1.1.0 =
+* New: "DWP Pro" admin submenu with a Free vs Pro comparison table and a link to get the Pro version.
+* New: "Mevabi Family Plugins" admin submenu listing other plugins by Mevabi.
+* New: "Shortcode Generator" submenu entry under Daily Word Puzzle.
+* Admin styles are now also loaded on the new pages.
+
 = 1.0.1 =
 * Compatibility tested with WordPress 7.1.
 * Minor compatibility and maintenance updates.
@@ -205,6 +227,9 @@ Yes. You can create custom vocabulary games, spelling activities, language-learn
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Adds the DWP Pro and Mevabi Family Plugins admin pages. No changes to existing puzzles or shortcodes.
 
 = 1.0.1 =
 Compatibility update for WordPress 7.1 and minor maintenance improvements.
