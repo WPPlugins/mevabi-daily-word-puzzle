@@ -3,7 +3,7 @@
  * Plugin Name:       Mevabi – Daily Word Puzzle
  * Plugin URI:        https://wordpress.org/plugins/mevabi-daily-word-puzzle/
  * Description:       Add customisable daily word puzzle games to any post or page via shortcode or Gutenberg block.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Mevabi Labs
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'MEVABI_DWP_VERSION',     '1.1.0' );
+define( 'MEVABI_DWP_VERSION',     '1.1.1' );
 define( 'MEVABI_DWP_DIR',         plugin_dir_path( __FILE__ ) );
 define( 'MEVABI_DWP_URL',         plugin_dir_url( __FILE__ ) );
 define( 'MEVABI_DWP_MAX_LETTERS', 5 );

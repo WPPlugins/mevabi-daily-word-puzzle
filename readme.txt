@@ -4,11 +4,11 @@ Tags: word puzzle, wordle game, daily puzzle, word guessing, educational game
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Create customizable word guessing games and daily word puzzles in WordPress using your own words. Add multiple puzzles with shortcodes or a Gutenberg block.
+Create customizable word guessing games and daily puzzles in WordPress using your own words, shortcodes, or Gutenberg blocks.
 
 == Description ==
 
@@ -213,6 +213,9 @@ Yes. You can create custom vocabulary games, spelling activities, language-learn
 
 == Changelog ==
 
+= 1.1.1 =
+* Shortened the plugin's short description to comply with the WordPress.org 150-character limit.
+
 = 1.1.0 =
 * New: "DWP Pro" admin submenu with a Free vs Pro comparison table and a link to get the Pro version.
 * New: "Mevabi Family Plugins" admin submenu listing other plugins by Mevabi.
@@ -227,6 +230,9 @@ Yes. You can create custom vocabulary games, spelling activities, language-learn
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Shortens the plugin's short description. No functional changes.
 
 = 1.1.0 =
 Adds the DWP Pro and Mevabi Family Plugins admin pages. No changes to existing puzzles or shortcodes.
